@@ -35,7 +35,8 @@ RUN apt-get -y install git ; \
 RUN pip3 install pysnmp ; \
     pip3 uninstall pyasn1 -y ; \
     pip3 install pyasn1==0.4.8 ; \
-    pip3 install netifaces
+    pip3 install netifaces ; \
+    pip3 install paho-mqtt
 
 VOLUME /src
 

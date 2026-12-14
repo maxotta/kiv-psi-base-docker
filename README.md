@@ -48,6 +48,8 @@ It adds the following packages:
     * `NetIfaces` - is a Python module to query the network interfaces. For more information, see the [NetIfaces website](https://pypi.org/project/netifaces/).
     * `PySNMP` - a cross-platform, pure-Python SNMP engine implementation. For more information, see the [PySNMP website](https://pypi.org/project/pysnmp/).
     * `Scapy` - is a powerful interactive packet manipulation tool, packet generator, network scanner, network discovery, packet sniffer, etc. For more information, see the [Scapy website](https://scapy.net) and the [Scapy documentation](https://scapy.readthedocs.io/en/latest/).
+    * `Paho MQTT client` - MQTT client library for Python. See [Usage and API](https://eclipse.dev/paho/files/paho.mqtt.python/html/#usage-and-api).
+ 
 ## Using the image
 
 If you want to use this image, just pull it with
